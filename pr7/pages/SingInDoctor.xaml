@@ -1,0 +1,144 @@
+﻿<Page x:Class="pr7.pages.SingInDoctor"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:pr7.pages"
+      xmlns:validators="clr-namespace:pr7.ValidationRules"
+      Height="450" Width="800"
+      Title="SingInDoctor">
+    <Grid>
+        <StackPanel Grid.Column="0" >
+            <StackPanel>
+                <StackPanel Orientation="Horizontal">
+                    <Label Content="Имя" />
+                    <TextBox x:Name="nameTextBox">
+                        <TextBox.Text>
+                            <Binding Path="Name" UpdateSourceTrigger="PropertyChanged" NotifyOnValidationError="True">
+                                <Binding.ValidationRules>
+                                    <validators:RequiredRule/>
+                                </Binding.ValidationRules>
+                            </Binding>
+                        </TextBox.Text>
+                    </TextBox>
+                </StackPanel>
+                <ItemsControl Foreground="Red" FontSize="12"
+                            ItemsSource="{Binding ElementName=nameTextBox, Path=(Validation.Errors)}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StackPanel>
+
+            <StackPanel >
+                <StackPanel Orientation="Horizontal">
+                    <Label Content="Фамилия" />
+                    <TextBox x:Name="lastNameTextBox" >
+                        <TextBox.Text>
+                            <Binding Path="LastName" UpdateSourceTrigger="PropertyChanged" NotifyOnValidationError="True">
+                                <Binding.ValidationRules>
+                                    <validators:RequiredRule/>
+                                </Binding.ValidationRules>
+                            </Binding>
+                        </TextBox.Text>
+                    </TextBox>
+                </StackPanel>
+                <ItemsControl Foreground="Red" FontSize="12"
+                            ItemsSource="{Binding ElementName=lastNameTextBox, Path=(Validation.Errors)}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StackPanel>
+
+            <StackPanel >
+                <StackPanel Orientation="Horizontal">
+                    <Label Content="Отчество"/>
+                    <TextBox x:Name="middleNameTextBox" >
+                        <TextBox.Text>
+                            <Binding Path="MiddleName" UpdateSourceTrigger="PropertyChanged" NotifyOnValidationError="True">
+                                <Binding.ValidationRules>
+                                    <validators:RequiredRule/>
+                                </Binding.ValidationRules>
+                            </Binding>
+                        </TextBox.Text>
+                    </TextBox>
+                </StackPanel>
+                <ItemsControl Foreground="Red" FontSize="12"
+                            ItemsSource="{Binding ElementName=middleNameTextBox, Path=(Validation.Errors)}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StackPanel>
+
+            <StackPanel >
+                <StackPanel Orientation="Horizontal">
+                    <Label Content="Специализация" />
+                    <TextBox x:Name="specialisationTextBox" >
+                        <TextBox.Text>
+                            <Binding Path="Specialisation" UpdateSourceTrigger="PropertyChanged" NotifyOnValidationError="True">
+                                <Binding.ValidationRules>
+                                    <validators:RequiredRule/>
+                                </Binding.ValidationRules>
+                            </Binding>
+                        </TextBox.Text>
+                    </TextBox>
+                </StackPanel>
+                <ItemsControl Foreground="Red" FontSize="12"
+                            ItemsSource="{Binding ElementName=specialisationTextBox, Path=(Validation.Errors)}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StackPanel>
+
+            <StackPanel >
+                <StackPanel Orientation="Horizontal">
+                    <Label Content="Пароль" />
+                    <PasswordBox x:Name="RegPasswordBox" PasswordChar="#" 
+                                PasswordChanged="RegPasswordBox_PasswordChanged" />
+                </StackPanel>
+                <ItemsControl x:Name="passwordErrorsControl" 
+                            Foreground="Red" 
+                            FontSize="12"
+                            ItemsSource="{Binding PasswordErrors}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding}" TextWrapping="Wrap"/>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StackPanel>
+
+            <StackPanel>
+                <StackPanel Orientation="Horizontal">
+                    <Label Content="Подтверждение" />
+                    <PasswordBox x:Name="ConfirmPasswordBox" PasswordChar="#" 
+                                PasswordChanged="ConfirmPasswordBox_PasswordChanged" />
+                </StackPanel>
+                <ItemsControl x:Name="confirmPasswordErrorsControl" 
+                            Foreground="Red" 
+                            FontSize="12"
+                            ItemsSource="{Binding ConfirmPasswordErrors}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <TextBlock Text="{Binding}" TextWrapping="Wrap"/>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StackPanel>
+
+            <Button Content="Зарегистрировать" Click="RegisterButton_Click" />
+            <Button Content="Назад" Click="BackButton_Click" />
+        </StackPanel>
+    </Grid>
+</Page>

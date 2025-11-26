@@ -1,0 +1,11 @@
+{
+  "Id": 13259,
+  "Name": "\u0436\u0435\u043A\u0430",
+  "LastName": "\u0431\u044B\u043A\u043E\u0432",
+  "MiddleName": "\u0430\u043B\u0435\u043A\u0441\u0430\u043D\u044F",
+  "Specialisation": "\u0433\u0438\u043D\u0435\u043A\u043E\u043B\u043E\u0433",
+  "Password": "\u0441\u0443\u0431\u043E\u0431\u0440\u0430\u0442",
+  "PasswordConfirm": "\u0441\u0443\u0431\u043E\u0431\u0440\u0430\u0442",
+  "ValidationError": null,
+  "IsValid": true
+}

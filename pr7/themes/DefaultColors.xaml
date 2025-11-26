@@ -1,0 +1,15 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <SolidColorBrush x:Key="WindowBackground" Color="#F8F9FA"/>
+    <SolidColorBrush x:Key="buttonStan" Color="#007ACC"/>
+    <SolidColorBrush x:Key="grey" Color="#6C757D"/>
+    <SolidColorBrush x:Key="butAdd" Color="#28A745"/>
+    <SolidColorBrush x:Key="ButDel" Color="#DC3545"/>
+    <SolidColorBrush x:Key="MouseOver" Color="#17A2B8"/>
+    <SolidColorBrush x:Key="PrimaryTextBrush" Color="#212529"/>
+    <!-- ИСПРАВЛЕНО: Text -> PrimaryTextBrush -->
+    <SolidColorBrush x:Key="InverseTextBrush" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="BorderBrush" Color="#DEE2E6"/>
+
+</ResourceDictionary>

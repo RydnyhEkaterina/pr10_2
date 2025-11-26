@@ -1,0 +1,50 @@
+{
+  "CurrentDiagnosis": "",
+  "CurrentRecommendations": "",
+  "Id": 1461035,
+  "Name": "\u044B\u0432",
+  "LastName": "\u044B\u0432",
+  "MiddleName": "\u044B\u0432",
+  "Birthday": "25,11,2007",
+  "PhoneNumber": "89953104012",
+  "AppointmentStories": [
+    {
+      "Date": "19.11.2025 20:43",
+      "DoctorId": 76756,
+      "Diagnosis": "\u044B\u0432",
+      "Recommendations": "\u044B\u0432"
+    },
+    {
+      "Date": "21.11.2025 21:22",
+      "DoctorId": 76756,
+      "Diagnosis": "ghgbv n",
+      "Recommendations": "gfcghfch"
+    },
+    {
+      "Date": "21.11.2025 23:44",
+      "DoctorId": 76756,
+      "Diagnosis": "\u0432\u0430",
+      "Recommendations": "\u0432\u0430"
+    },
+    {
+      "Date": "21.11.2025 23:44",
+      "DoctorId": 76756,
+      "Diagnosis": "\u0432\u0430",
+      "Recommendations": "\u0432\u0430"
+    },
+    {
+      "Date": "22.11.2025 23:15",
+      "DoctorId": 76756,
+      "Diagnosis": "\u0444\u044B\u0432",
+      "Recommendations": "\u0444\u044B\u0432"
+    },
+    {
+      "Date": "26.11.2025 13:28",
+      "DoctorId": 76756,
+      "Diagnosis": "\u0443\u0446",
+      "Recommendations": "\u0446\u0443"
+    }
+  ],
+  "FormattedBirthday": "25.11.2007",
+  "FormattedPhoneNumber": "8 (995) 310 40 12"
+}

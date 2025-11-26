@@ -1,0 +1,20 @@
+{
+  "CurrentDiagnosis": "",
+  "CurrentRecommendations": "",
+  "Id": 7097806,
+  "Name": "\u044B\u0432\u0430",
+  "LastName": "\u044B\u0432",
+  "MiddleName": "\u044B\u0432",
+  "Birthday": "21.11.2009",
+  "PhoneNumber": "8995310012",
+  "AppointmentStories": [
+    {
+      "Date": "26.11.2025 13:27",
+      "DoctorId": 76756,
+      "Diagnosis": "\u044B\u0432\u0430",
+      "Recommendations": "\u044B\u0432\u0430"
+    }
+  ],
+  "FormattedBirthday": "21.11.2009",
+  "FormattedPhoneNumber": "8995310012"
+}

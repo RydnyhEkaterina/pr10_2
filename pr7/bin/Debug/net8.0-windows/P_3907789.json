@@ -1,0 +1,24 @@
+{
+  "CurrentDiagnosis": "",
+  "CurrentRecommendations": "",
+  "Id": 3907789,
+  "Name": "\u0444\u044B\u0432",
+  "LastName": "\u0444\u044B\u0432",
+  "MiddleName": "\u044B\u0432\u0444",
+  "Birthday": "\u0444\u044B\u0432",
+  "PhoneNumber": "\u0443\u043A\u0446\u0443\u043A",
+  "AppointmentStories": [
+    {
+      "Date": "21.11.2025 22:34",
+      "DoctorId": 76756,
+      "Diagnosis": "\u0432\u0430\u044B",
+      "Recommendations": "\u0444\u044B\u0432"
+    },
+    {
+      "Date": "21.11.2025 22:34",
+      "DoctorId": 76756,
+      "Diagnosis": "\u0446\u0443\u043A",
+      "Recommendations": ""
+    }
+  ]
+}

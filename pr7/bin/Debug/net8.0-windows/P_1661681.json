@@ -1,0 +1,26 @@
+{
+  "CurrentDiagnosis": "",
+  "CurrentRecommendations": "",
+  "Id": 1661681,
+  "Name": "\u0430\u043F",
+  "LastName": "\u0430\u043F",
+  "MiddleName": "\u0430\u043F",
+  "Birthday": "25.11.2007",
+  "PhoneNumber": "89953104012",
+  "AppointmentStories": [
+    {
+      "Date": "26.11.2025 13:32",
+      "DoctorId": 76756,
+      "Diagnosis": "\u0432\u0430",
+      "Recommendations": "\u0432\u0430"
+    },
+    {
+      "Date": "26.11.2025 13:33",
+      "DoctorId": 76756,
+      "Diagnosis": "\u0432\u0430\u0432",
+      "Recommendations": "\u0432\u0430\u0432\u0430"
+    }
+  ],
+  "FormattedBirthday": "25.11.2007",
+  "FormattedPhoneNumber": "8 (995) 310 40 12"
+}

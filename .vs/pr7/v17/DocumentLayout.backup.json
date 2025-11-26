@@ -1,0 +1,561 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\st310-08\\Downloads\\pr10-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\pages\\changeinfopatient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\pages\\changeinfopatient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\pages\\singupdoctor.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\pages\\singupdoctor.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\pages\\singupdoctor.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\pages\\singupdoctor.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\pages\\singindoctor.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\pages\\singindoctor.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\pages\\singindoctor.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\pages\\singindoctor.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\pages\\reception.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\pages\\reception.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\pages\\reception.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\pages\\reception.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\pages\\mainscreen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\pages\\mainscreen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\pages\\createpatient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\pages\\createpatient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\pages\\changeinfopatient.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\pages\\changeinfopatient.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\pages\\mainscreen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\pages\\mainscreen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\pages\\createpatient.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\pages\\createpatient.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\validationrules\\numericrule .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\validationrules\\numericrule .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\validationrules\\phonerule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\validationrules\\phonerule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\validationrules\\daterule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\validationrules\\daterule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\validationrules\\passwordmatchrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\validationrules\\passwordmatchrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\validationrules\\requiredrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\validationrules\\requiredrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\validationrules\\minlengthrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\validationrules\\minlengthrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\themes\\darktheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\themes\\darktheme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\themes\\darkcolors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\themes\\darkcolors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\themes\\darkcolors.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\themes\\darkcolors.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\themes\\defaultcolors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\themes\\defaultcolors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\themehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\themehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\AppData\\Local\\Temp\\.vsdbgsrc\\adba73314a80ada0366302ebf9fa965687b438599f6992b45df62e4d553ec3bf\\EventRoute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|c:\\users\\st310-08\\downloads\\pr10-main\\pr7\\pr7.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{0AB6441A-5959-493D-9081-2A53016E6C96}|pr7\\pr7.csproj|solutionrelative:pr7\\pr7.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 236,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreatePatient.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pages\\CreatePatient.xaml.cs",
+              "RelativeDocumentMoniker": "pr7\\pages\\CreatePatient.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pages\\CreatePatient.xaml.cs",
+              "RelativeToolTip": "pr7\\pages\\CreatePatient.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T08:45:35.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SingInDoctor.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pages\\SingInDoctor.xaml.cs",
+              "RelativeDocumentMoniker": "pr7\\pages\\SingInDoctor.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pages\\SingInDoctor.xaml.cs",
+              "RelativeToolTip": "pr7\\pages\\SingInDoctor.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJIAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T08:26:33.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Reception.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pages\\Reception.xaml.cs",
+              "RelativeDocumentMoniker": "pr7\\pages\\Reception.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pages\\Reception.xaml.cs",
+              "RelativeToolTip": "pr7\\pages\\Reception.xaml.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAAwDAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T14:49:41.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChangeInfoPatient.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pages\\ChangeInfoPatient.xaml",
+              "RelativeDocumentMoniker": "pr7\\pages\\ChangeInfoPatient.xaml",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pages\\ChangeInfoPatient.xaml",
+              "RelativeToolTip": "pr7\\pages\\ChangeInfoPatient.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-19T08:57:33.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SingUpDoctor.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pages\\SingUpDoctor.xaml.cs",
+              "RelativeDocumentMoniker": "pr7\\pages\\SingUpDoctor.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pages\\SingUpDoctor.xaml.cs",
+              "RelativeToolTip": "pr7\\pages\\SingUpDoctor.xaml.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowGMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T14:51:28.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ChangeInfoPatient.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pages\\ChangeInfoPatient.xaml.cs",
+              "RelativeDocumentMoniker": "pr7\\pages\\ChangeInfoPatient.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pages\\ChangeInfoPatient.xaml.cs",
+              "RelativeToolTip": "pr7\\pages\\ChangeInfoPatient.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T08:33:24.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainScreen.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pages\\MainScreen.xaml.cs",
+              "RelativeDocumentMoniker": "pr7\\pages\\MainScreen.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pages\\MainScreen.xaml.cs",
+              "RelativeToolTip": "pr7\\pages\\MainScreen.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T14:47:29.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SingInDoctor.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pages\\SingInDoctor.xaml",
+              "RelativeDocumentMoniker": "pr7\\pages\\SingInDoctor.xaml",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pages\\SingInDoctor.xaml",
+              "RelativeToolTip": "pr7\\pages\\SingInDoctor.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-19T08:21:46.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DateRule.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\ValidationRules\\DateRule.cs",
+              "RelativeDocumentMoniker": "pr7\\ValidationRules\\DateRule.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\ValidationRules\\DateRule.cs",
+              "RelativeToolTip": "pr7\\ValidationRules\\DateRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:02:28.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PhoneRule.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\ValidationRules\\PhoneRule.cs",
+              "RelativeDocumentMoniker": "pr7\\ValidationRules\\PhoneRule.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\ValidationRules\\PhoneRule.cs",
+              "RelativeToolTip": "pr7\\ValidationRules\\PhoneRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:02:46.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreatePatient.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pages\\CreatePatient.xaml",
+              "RelativeDocumentMoniker": "pr7\\pages\\CreatePatient.xaml",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pages\\CreatePatient.xaml",
+              "RelativeToolTip": "pr7\\pages\\CreatePatient.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-19T08:50:05.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Reception.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pages\\Reception.xaml",
+              "RelativeDocumentMoniker": "pr7\\pages\\Reception.xaml",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pages\\Reception.xaml",
+              "RelativeToolTip": "pr7\\pages\\Reception.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-19T08:53:53.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainScreen.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pages\\MainScreen.xaml",
+              "RelativeDocumentMoniker": "pr7\\pages\\MainScreen.xaml",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pages\\MainScreen.xaml",
+              "RelativeToolTip": "pr7\\pages\\MainScreen.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-19T08:44:02.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SingUpDoctor.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pages\\SingUpDoctor.xaml",
+              "RelativeDocumentMoniker": "pr7\\pages\\SingUpDoctor.xaml",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pages\\SingUpDoctor.xaml",
+              "RelativeToolTip": "pr7\\pages\\SingUpDoctor.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-19T08:42:47.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MinLengthRule.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\ValidationRules\\MinLengthRule.cs",
+              "RelativeDocumentMoniker": "pr7\\ValidationRules\\MinLengthRule.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\ValidationRules\\MinLengthRule.cs",
+              "RelativeToolTip": "pr7\\ValidationRules\\MinLengthRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T07:11:06.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "NumericRule .cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\ValidationRules\\NumericRule .cs",
+              "RelativeDocumentMoniker": "pr7\\ValidationRules\\NumericRule .cs",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\ValidationRules\\NumericRule .cs",
+              "RelativeToolTip": "pr7\\ValidationRules\\NumericRule .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T08:11:40.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\Doctor.cs",
+              "RelativeDocumentMoniker": "pr7\\Doctor.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\Doctor.cs",
+              "RelativeToolTip": "pr7\\Doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T16:36:00.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "pr7\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\AssemblyInfo.cs",
+              "RelativeToolTip": "pr7\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T14:41:32.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PasswordMatchRule.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\ValidationRules\\PasswordMatchRule.cs",
+              "RelativeDocumentMoniker": "pr7\\ValidationRules\\PasswordMatchRule.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\ValidationRules\\PasswordMatchRule.cs",
+              "RelativeToolTip": "pr7\\ValidationRules\\PasswordMatchRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T07:11:29.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RequiredRule.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\ValidationRules\\RequiredRule.cs",
+              "RelativeDocumentMoniker": "pr7\\ValidationRules\\RequiredRule.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\ValidationRules\\RequiredRule.cs",
+              "RelativeToolTip": "pr7\\ValidationRules\\RequiredRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T07:11:59.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DarkTheme.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\themes\\DarkTheme.xaml",
+              "RelativeDocumentMoniker": "pr7\\themes\\DarkTheme.xaml",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\themes\\DarkTheme.xaml",
+              "RelativeToolTip": "pr7\\themes\\DarkTheme.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-24T08:52:39.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\Patient.cs",
+              "RelativeDocumentMoniker": "pr7\\Patient.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\Patient.cs",
+              "RelativeToolTip": "pr7\\Patient.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAAwGEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:29:39.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "pr7\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\MainWindow.xaml",
+              "RelativeToolTip": "pr7\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-23T16:21:56.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DarkColors.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\themes\\DarkColors.xaml",
+              "RelativeDocumentMoniker": "pr7\\themes\\DarkColors.xaml",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\themes\\DarkColors.xaml",
+              "RelativeToolTip": "pr7\\themes\\DarkColors.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-21T12:53:44.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DarkColors.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\themes\\DarkColors.xaml",
+              "RelativeDocumentMoniker": "pr7\\themes\\DarkColors.xaml",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\themes\\DarkColors.xaml",
+              "RelativeToolTip": "pr7\\themes\\DarkColors.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-21T13:38:13.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DefaultColors.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\themes\\DefaultColors.xaml",
+              "RelativeDocumentMoniker": "pr7\\themes\\DefaultColors.xaml",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\themes\\DefaultColors.xaml",
+              "RelativeToolTip": "pr7\\themes\\DefaultColors.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-21T12:53:28.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ThemeHelper.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\ThemeHelper.cs",
+              "RelativeDocumentMoniker": "pr7\\ThemeHelper.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\ThemeHelper.cs",
+              "RelativeToolTip": "pr7\\ThemeHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T12:49:16.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "pr7\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\MainWindow.xaml.cs",
+              "RelativeToolTip": "pr7\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAYwIAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T16:21:52.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\App.xaml.cs",
+              "RelativeDocumentMoniker": "pr7\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\App.xaml.cs",
+              "RelativeToolTip": "pr7\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T12:57:32.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\App.xaml",
+              "RelativeDocumentMoniker": "pr7\\App.xaml",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\App.xaml",
+              "RelativeToolTip": "pr7\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-21T12:57:30.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "EventRoute.cs",
+              "DocumentMoniker": "C:\\Users\\user\\AppData\\Local\\Temp\\.vsdbgsrc\\adba73314a80ada0366302ebf9fa965687b438599f6992b45df62e4d553ec3bf\\EventRoute.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\user\\AppData\\Local\\Temp\\.vsdbgsrc\\adba73314a80ada0366302ebf9fa965687b438599f6992b45df62e4d553ec3bf\\EventRoute.cs",
+              "ToolTip": "C:\\Users\\user\\AppData\\Local\\Temp\\.vsdbgsrc\\adba73314a80ada0366302ebf9fa965687b438599f6992b45df62e4d553ec3bf\\EventRoute.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "RelativeToolTip": "..\\..\\..\\user\\AppData\\Local\\Temp\\.vsdbgsrc\\adba73314a80ada0366302ebf9fa965687b438599f6992b45df62e4d553ec3bf\\EventRoute.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAuwIgAAAApAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T17:21:07.338Z",
+              "EditorCaption": " [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\App.config",
+              "RelativeDocumentMoniker": "pr7\\App.config",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\App.config",
+              "RelativeToolTip": "pr7\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-21T13:55:27.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "pr7",
+              "DocumentMoniker": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pr7.csproj",
+              "RelativeDocumentMoniker": "pr7\\pr7.csproj",
+              "ToolTip": "C:\\Users\\st310-08\\Downloads\\pr10-main\\pr7\\pr7.csproj",
+              "RelativeToolTip": "pr7\\pr7.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-21T12:59:54.902Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

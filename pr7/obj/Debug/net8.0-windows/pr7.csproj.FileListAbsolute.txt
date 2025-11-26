@@ -1,0 +1,190 @@
+C:\Users\user\source\repos\pr7\pr7\bin\Debug\net8.0-windows\pr7.exe
+C:\Users\user\source\repos\pr7\pr7\bin\Debug\net8.0-windows\pr7.deps.json
+C:\Users\user\source\repos\pr7\pr7\bin\Debug\net8.0-windows\pr7.runtimeconfig.json
+C:\Users\user\source\repos\pr7\pr7\bin\Debug\net8.0-windows\pr7.dll
+C:\Users\user\source\repos\pr7\pr7\bin\Debug\net8.0-windows\pr7.pdb
+C:\Users\user\source\repos\pr7\pr7\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\user\source\repos\pr7\pr7\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\user\source\repos\pr7\pr7\obj\Debug\net8.0-windows\pr7_MarkupCompile.cache
+C:\Users\user\source\repos\pr7\pr7\obj\Debug\net8.0-windows\pr7_MarkupCompile.lref
+C:\Users\user\source\repos\pr7\pr7\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\user\source\repos\pr7\pr7\obj\Debug\net8.0-windows\pr7.g.resources
+C:\Users\user\source\repos\pr7\pr7\obj\Debug\net8.0-windows\pr7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\pr7\pr7\obj\Debug\net8.0-windows\pr7.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\pr7\pr7\obj\Debug\net8.0-windows\pr7.AssemblyInfo.cs
+C:\Users\user\source\repos\pr7\pr7\obj\Debug\net8.0-windows\pr7.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\pr7\pr7\obj\Debug\net8.0-windows\pr7.dll
+C:\Users\user\source\repos\pr7\pr7\obj\Debug\net8.0-windows\refint\pr7.dll
+C:\Users\user\source\repos\pr7\pr7\obj\Debug\net8.0-windows\pr7.pdb
+C:\Users\user\source\repos\pr7\pr7\obj\Debug\net8.0-windows\pr7.genruntimeconfig.cache
+C:\Users\user\source\repos\pr7\pr7\obj\Debug\net8.0-windows\ref\pr7.dll
+C:\Users\st310-04\Downloads\pr7\pr7\bin\Debug\net8.0-windows\pr7.exe
+C:\Users\st310-04\Downloads\pr7\pr7\bin\Debug\net8.0-windows\pr7.deps.json
+C:\Users\st310-04\Downloads\pr7\pr7\bin\Debug\net8.0-windows\pr7.runtimeconfig.json
+C:\Users\st310-04\Downloads\pr7\pr7\bin\Debug\net8.0-windows\pr7.dll
+C:\Users\st310-04\Downloads\pr7\pr7\bin\Debug\net8.0-windows\pr7.pdb
+C:\Users\st310-04\Downloads\pr7\pr7\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\st310-04\Downloads\pr7\pr7\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\st310-04\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pr7_MarkupCompile.cache
+C:\Users\st310-04\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pr7_MarkupCompile.lref
+C:\Users\st310-04\Downloads\pr7\pr7\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\st310-04\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pr7.g.resources
+C:\Users\st310-04\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pr7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st310-04\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pr7.AssemblyInfoInputs.cache
+C:\Users\st310-04\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pr7.AssemblyInfo.cs
+C:\Users\st310-04\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pr7.csproj.CoreCompileInputs.cache
+C:\Users\st310-04\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pr7.sourcelink.json
+C:\Users\st310-04\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pr7.dll
+C:\Users\st310-04\Downloads\pr7\pr7\obj\Debug\net8.0-windows\refint\pr7.dll
+C:\Users\st310-04\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pr7.pdb
+C:\Users\st310-04\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pr7.genruntimeconfig.cache
+C:\Users\st310-04\Downloads\pr7\pr7\obj\Debug\net8.0-windows\ref\pr7.dll
+C:\Users\st310-04\Desktop\pr7\pr7\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\st310-04\Desktop\pr7\pr7\obj\Debug\net8.0-windows\pages\SingInDoctor.g.cs
+C:\Users\st310-04\Desktop\pr7\pr7\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\st310-04\Desktop\pr7\pr7\obj\Debug\net8.0-windows\pr7_MarkupCompile.cache
+C:\Users\st310-04\Desktop\pr7\pr7\obj\Debug\net8.0-windows\pr7_MarkupCompile.lref
+C:\Users\st310-04\Desktop\pr7\pr7\obj\Debug\net8.0-windows\pages\CreatePatient.g.cs
+C:\Users\st310-04\Desktop\pr7\pr7\obj\Debug\net8.0-windows\pages\MainScreen.g.cs
+C:\Users\st310-04\Desktop\pr7\pr7\obj\Debug\net8.0-windows\pages\SingUpDoctor.g.cs
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pages\ChangeInfoPatient.g.cs
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pages\CreatePatient.g.cs
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pages\MainScreen.g.cs
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pages\Reception.g.cs
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pages\SingInDoctor.g.cs
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pages\SingUpDoctor.g.cs
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pr7_MarkupCompile.cache
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pr7_MarkupCompile.lref
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\bin\Debug\net8.0-windows\pr7.exe
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\bin\Debug\net8.0-windows\pr7.deps.json
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\bin\Debug\net8.0-windows\pr7.runtimeconfig.json
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\bin\Debug\net8.0-windows\pr7.dll
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\bin\Debug\net8.0-windows\pr7.pdb
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pages\ChangeInfoPatient.baml
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pages\CreatePatient.baml
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pages\MainScreen.baml
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pages\Reception.baml
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pages\SingInDoctor.baml
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pages\SingUpDoctor.baml
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pr7.g.resources
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pr7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pr7.AssemblyInfoInputs.cache
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pr7.AssemblyInfo.cs
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pr7.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pr7.dll
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\refint\pr7.dll
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pr7.pdb
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pr7.genruntimeconfig.cache
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\ref\pr7.dll
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\bin\Debug\net8.0-windows\pr7.dll.config
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pr7.sourcelink.json
+C:\Users\user\Downloads\Telegram Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\App.baml
+C:\Users\user\Desktop\pr7\pr7\pr7\bin\Debug\net8.0-windows\pr7.exe
+C:\Users\user\Desktop\pr7\pr7\pr7\bin\Debug\net8.0-windows\pr7.dll.config
+C:\Users\user\Desktop\pr7\pr7\pr7\bin\Debug\net8.0-windows\pr7.deps.json
+C:\Users\user\Desktop\pr7\pr7\pr7\bin\Debug\net8.0-windows\pr7.runtimeconfig.json
+C:\Users\user\Desktop\pr7\pr7\pr7\bin\Debug\net8.0-windows\pr7.dll
+C:\Users\user\Desktop\pr7\pr7\pr7\bin\Debug\net8.0-windows\pr7.pdb
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\App.baml
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pages\ChangeInfoPatient.g.cs
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pages\CreatePatient.g.cs
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pages\MainScreen.g.cs
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pages\Reception.g.cs
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pages\SingInDoctor.g.cs
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pages\SingUpDoctor.g.cs
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pr7_MarkupCompile.cache
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pr7_MarkupCompile.lref
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pages\ChangeInfoPatient.baml
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pages\CreatePatient.baml
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pages\MainScreen.baml
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pages\Reception.baml
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pages\SingInDoctor.baml
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pages\SingUpDoctor.baml
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pr7.g.resources
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pr7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pr7.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pr7.AssemblyInfo.cs
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pr7.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pr7.sourcelink.json
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pr7.dll
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\refint\pr7.dll
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pr7.pdb
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\pr7.genruntimeconfig.cache
+C:\Users\user\Desktop\pr7\pr7\pr7\obj\Debug\net8.0-windows\ref\pr7.dll
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\App.baml
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pages\ChangeInfoPatient.g.cs
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pages\CreatePatient.g.cs
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pages\MainScreen.g.cs
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pages\Reception.g.cs
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pages\SingInDoctor.g.cs
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pages\SingUpDoctor.g.cs
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pr7_MarkupCompile.cache
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pr7_MarkupCompile.lref
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pages\CreatePatient.baml
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pages\MainScreen.baml
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pages\Reception.baml
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pages\SingInDoctor.baml
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pages\SingUpDoctor.baml
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pr7.dll
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\refint\pr7.dll
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pr7.pdb
+C:\Users\rudni\Downloads\pr7\pr7\bin\Debug\net8.0-windows\pr7.exe
+C:\Users\rudni\Downloads\pr7\pr7\bin\Debug\net8.0-windows\pr7.dll.config
+C:\Users\rudni\Downloads\pr7\pr7\bin\Debug\net8.0-windows\pr7.deps.json
+C:\Users\rudni\Downloads\pr7\pr7\bin\Debug\net8.0-windows\pr7.runtimeconfig.json
+C:\Users\rudni\Downloads\pr7\pr7\bin\Debug\net8.0-windows\pr7.dll
+C:\Users\rudni\Downloads\pr7\pr7\bin\Debug\net8.0-windows\pr7.pdb
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pages\ChangeInfoPatient.baml
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pr7.g.resources
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pr7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pr7.AssemblyInfoInputs.cache
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pr7.AssemblyInfo.cs
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pr7.csproj.CoreCompileInputs.cache
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pr7.sourcelink.json
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\pr7.genruntimeconfig.cache
+C:\Users\rudni\Downloads\pr7\pr7\obj\Debug\net8.0-windows\ref\pr7.dll
+C:\Users\st310-08\Downloads\pr10-main\pr7\bin\Debug\net8.0-windows\pr7.exe
+C:\Users\st310-08\Downloads\pr10-main\pr7\bin\Debug\net8.0-windows\pr7.dll.config
+C:\Users\st310-08\Downloads\pr10-main\pr7\bin\Debug\net8.0-windows\pr7.deps.json
+C:\Users\st310-08\Downloads\pr10-main\pr7\bin\Debug\net8.0-windows\pr7.runtimeconfig.json
+C:\Users\st310-08\Downloads\pr10-main\pr7\bin\Debug\net8.0-windows\pr7.dll
+C:\Users\st310-08\Downloads\pr10-main\pr7\bin\Debug\net8.0-windows\pr7.pdb
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\App.baml
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\pages\ChangeInfoPatient.g.cs
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\pages\CreatePatient.g.cs
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\pages\MainScreen.g.cs
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\pages\Reception.g.cs
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\pages\SingInDoctor.g.cs
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\pages\SingUpDoctor.g.cs
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\pr7_MarkupCompile.cache
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\pr7_MarkupCompile.lref
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\pages\ChangeInfoPatient.baml
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\pages\CreatePatient.baml
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\pages\MainScreen.baml
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\pages\Reception.baml
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\pages\SingInDoctor.baml
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\pages\SingUpDoctor.baml
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\pr7.g.resources
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\pr7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\pr7.AssemblyInfoInputs.cache
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\pr7.AssemblyInfo.cs
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\pr7.csproj.CoreCompileInputs.cache
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\pr7.sourcelink.json
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\pr7.dll
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\refint\pr7.dll
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\pr7.pdb
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\pr7.genruntimeconfig.cache
+C:\Users\st310-08\Downloads\pr10-main\pr7\obj\Debug\net8.0-windows\ref\pr7.dll
